@@ -35,7 +35,7 @@ Impact cratering process; Impact Simulation; Geological processes on the Moon an
 ------
 **Papers on peer-review journals** (* Corresponding author)
 1. **Wang, Y.**, Xiao, Z.*, Xu, R., Li, J-Y., 2026. Neglectable melt production by secondary impacts on the Moon. _Geophysical Research Letters_, in prep.
-2. **Wang, Y.**, Xiao, Z.*, Wünnemann, K., Luo, F., Xu, R., Ma, Y., Wang, S., Li, J-Y., Cui, J., 2026. Nonuniform morphometry of simple craters on the Moon. _The Planetary Science Journal_, under review.**Wang, Y.**, Xiao, Z.*, Xu, R., Wünnemann, K., Li, J-Y., 2026. Effect of impactor oblateness on the formation of lunar simple craters. _Astronomy & Astrophysics_, under review.
+2. **Wang, Y.**, Xiao, Z.*, Wünnemann, K., Luo, F., Xu, R., Ma, Y., Wang, S., Li, J-Y., Cui, J., 2026. Nonuniform morphometry of simple craters on the Moon. _The Planetary Science Journal_, under review.
 3.	**Wang, Y.**, Xiao, Z.*, Xu, R., Wünnemann, K., Li, J-Y., 2026. [Effect of impactor oblateness on the formation of lunar simple craters.](https://doi.org/10.1051/0004-6361/202659315) _Astronomy & Astrophysics_, 710, A304.
 4.	Ouyang, H., Xiao, Z.*, **Wang, Y.** *, Ma, Y., Luo, F., Xu, R., 2025. [Topographic roughness of continuous ejecta deposits of kilometer-size simple craters on the Moon and Mars.](https://doi.org/10.1016/j.geomorph.2026.110176) _Geomorphology_, 496, 110176.
 5.	**Wang, Y.**, Xiao, Z.*, Ma, P., Ouyang, H., Cao, W., 2024. [Geological context of the SLIM landing site.](https://doi.org/10.1007/s12583-024-1986-8) _Journal of Earth Science_, 35(2), 708–711. 
