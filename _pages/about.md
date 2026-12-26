@@ -149,7 +149,7 @@ Impact cratering process; Impact Simulation; Geological processes on the Moon an
 
 🖋️ Services
 ------
-**Reviewer for:**	Geo-spatial Information Science; Fundamental Research; Journal of Geophysical Research: Planets; Planetary Research; Journal of Earth Science; Icarus; etc.  
+**Journal Reviewer:**	Geo-spatial Information Science; Fundamental Research; Journal of Geophysical Research: Planets; Planetary Research; Journal of Earth Science; Icarus; etc.  
 **Fund Reviewer:**	National Natural Science Foundation of China  
 **Community:** Organizing Committee Member, 3rd National Planetary Science Conference, 2026
 
